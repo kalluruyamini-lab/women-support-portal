@@ -1,43 +1,35 @@
-# Women Support and Awareness Portal (MERN)
+# 💜 Women Support Portal
 
-Visitors browse, search and filter information on women's rights, government schemes, helplines
-and support organizations. An admin logs in to add, edit and delete it.
+## 📌 About the Project
+Women Support Portal is a web-based platform focused on women's safety, awareness, empowerment, and support. It provides useful information and resources to help women access guidance and understand their rights.
 
-## Technologies
-MongoDB Atlas, Express, React (Vite), Node.js, Mongoose, JWT, bcrypt, React Router, Fetch API
+## 🌐 Live Demo
+https://women-support-portal-five.vercel.app/
 
-## Setup
-1. `cd server`, copy `.env.example` to `.env`, fill the values
-2. `npm install`, then `npm run seed` (once), then `npm run dev`
-3. In a second terminal: `cd client`, copy `.env.example` to `.env`
-4. `npm install`, then `npm run dev`, open http://localhost:5173
+## ✨ Features
+- Women's Safety Awareness
+- Women Empowerment Information
+- Legal Rights Awareness
+- Health and Wellness Resources
+- Educational Information
+- Support and Guidance
+- User-Friendly Interface
+- Responsive Web Design
 
-## Environment variables
-Server: PORT, MONGO_URI, JWT_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD, CLIENT_URL
-Client: VITE_API_URL
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
 
-## API endpoints
-| Method | Endpoint | Access |
-|---|---|---|
-| POST | /api/auth/login | Public |
-| GET | /api/resources | Public |
-| GET | /api/resources/:id | Public |
-| POST | /api/resources | Admin |
-| PUT | /api/resources/:id | Admin |
-| DELETE | /api/resources/:id | Admin |
+## 🎯 Project Objective
+The objective of this project is to create awareness about women's rights, safety, and empowerment by providing helpful information through an accessible online platform.
 
-Admin routes need the header `Authorization: Bearer <token>`.
+## ⚙️ How to Run Locally
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Install the required dependencies, if any.
+4. Run the project using the appropriate command.
+5. Open it in your browser.
 
-## Deployment
-- Backend (for example Render): root `server`, start command `npm start`, add the server variables
-- Frontend (for example Vercel/Netlify): root `client`, build `npm run build`, output `dist`, set VITE_API_URL
-- Set CLIENT_URL to the frontend URL (no trailing slash)
-
-## Test admin login
-(fill in your demo email and password)
-
-## Live link and screenshots
-(add yours)
-
-## AI prompts used
-(add at least three prompts you used, each with one line on what you checked or corrected)
+## 👩‍💻 Author
+Yamini
